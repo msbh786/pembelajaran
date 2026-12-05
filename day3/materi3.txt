@@ -1,0 +1,2 @@
+penjelasan tentang command nano, mkdir dan grep
+dan command lain seperti rm, rmdir, tail, touch, 
