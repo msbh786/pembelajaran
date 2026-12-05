@@ -1,0 +1,10 @@
+pada pertemuan ke 4 yaitu membahas penggunaan git dan juga github 
+mulai dari pembuatan repo dan push
+command commit 
+Bash pertama git add namafile.txt
+menambahkan ke server perubahan , file mana saja yang akan di masukkanke server perubahan
+
+Bash kedua Git Commit "pesan..."
+( memberikan pesan, sebagai tanda perubhan akhir )
+
+Bash Ketiga git push origin master 
