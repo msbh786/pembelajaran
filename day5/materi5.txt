@@ -1,2 +1,2 @@
-buah
-semangka
+praktek di terminal git 
+
