@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>day11</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.65;
+            color: #1e293b;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 24px 16px;
+        }
+
+        .konten {
+            max-width: 99%;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .kartu {
+            background-color: #ffffff;
+            border: 1px solid #22c55e;
+            border-radius: 12px;
+            padding: 14px 20px;
+            max-width: 300px;
+            margin: 0 auto 18px auto;
+
+        }
+
+        .font1 {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 20px;
+            text-align: center;
+            margin: 0;
+            color: #0f172a;
+        }
+
+        .span1 {
+            background-color: #fef08a;
+            color: #854d0e;
+            font-weight: bold;
+            padding: 2px 7px;
+            border-radius: 5px;
+        }
+
+        .blok-tag {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+            box-shadow: 0 2px 8px #0f172a0a;
+        }
+
+        .font2 {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-family: Consolas, Monaco, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+        }
+
+        .span2 {
+            color: #8b4513;
+            background-color: #faebd7;
+
+        }
+
+        .hasil-div {
+            background-color: #7c3aed;
+            color: #f8fafc;
+            
+        }
+
+        .kesimpulan {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-top: 20px;
+        }
+
+        ul {
+            margin-top: 6px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #cbd5e1;
+            margin: 24px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="konten">
+
+        <!-- Bagian 1: Tag <span> -->
+        <section>
+            <div class="kartu">
+                <h1 class="font1">tag &lt;span&gt;</h1>
+            </div>
+
+            <div class="blok-tag">
+                <p>
+                    <span class="span1">&lt;span&gt;</span> is an inline element. &#8220;elemen sebaris&#8221;
+                </p>
+
+                <p><b>Contoh:</b></p>
+                <p class="font2">
+                    BRI merupakan mitra keuangan terpercaya yang menghadirkan solusi perbankan lengkap &lt;span style="color: #8b4513; background-color: #faebd7;"&gt;untuk mendukung kebutuhan pribadi dan bisnis Anda.&lt;/span&gt;
+                </p>
+
+                <p><b>Hasilnya:</b></p>
+                <p>
+                    BRI merupakan mitra keuangan terpercaya yang menghadirkan solusi perbankan lengkap
+                    <span class="span2">untuk mendukung kebutuhan pribadi dan bisnis Anda.</span>
+                </p>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Bagian 2: Tag <div> -->
+        <section>
+            <div class="kartu">
+                <h1 class="font1">tag &lt;div&gt;</h1>
+            </div>
+
+            <div class="blok-tag">
+                <p>
+                    <span class="span1">&lt;div&gt;</span> is a block-level element. &#8220;elemen tingkat blok&#8221;
+                </p>
+
+                <p><b>Contoh:</b></p>
+                <p class="font2">
+                    BRI merupakan mitra keuangan terpercaya yang menghadirkan solusi perbankan lengkap &lt;div style="background-color: #7c3aed; color: #f8fafc;"&gt;untuk mendukung kebutuhan pribadi dan bisnis Anda.&lt;/div&gt;
+                </p>
+
+                <p><b>Hasilnya:</b></p>
+                <div>
+                    BRI merupakan mitra keuangan terpercaya yang menghadirkan solusi perbankan lengkap
+                    <div class="hasil-div">untuk mendukung kebutuhan pribadi dan bisnis Anda.</div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Bagian 3: Kesimpulan -->
+        <section class="kesimpulan">
+            <p><b>Kesimpulannya:</b></p>
+
+            <p><b>tag &lt;span&gt; :</b></p>
+            <ul>
+                <li>Inline (hanya selebar kontennya dan menyatu dalam baris kalimat yang sama).</li>
+                <li>Membungkus bagian kecil teks (satu kata, frasa, atau ikon di dalam kalimat).</li>
+                <li>Boleh diletakkan di dalam tag &lt;span&gt; maupun &lt;div&gt;.</li>
+                <li>Tidak bisa diatur width dan height-nya secara langsung.</li>
+                <li>Tidak sampai membuat garis baru.</li>
+            </ul>
+
+            <p><b>tag &lt;div&gt; :</b></p>
+            <ul>
+                <li><b>Block-level</b> (memenuhi 100% lebar layar dan otomatis membuat baris baru).</li>
+                <li>Membungkus bagian besar/struktur layout (kotak kartu, kolom, bagian halaman).</li>
+                <li>Tidak boleh diletakkan di dalam tag &lt;p&gt;.</li>
+                <li>Bisa diatur lebar (width) dan tinggi (height) secara langsung.</li>
+                <li>Membuat garis baru.</li>
+            </ul>
+        </section>
+
+    </div>
+</body>
+</html>
