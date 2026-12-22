@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    line-height: 1.65;
+    color: #1e293b;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 24px 16px;
+}
+
+.konten {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.kartu {
+    background-color: #ffffff;
+    border: 1px solid #22c55e;
+    border-radius: 12px;
+    padding: 14px 20px;
+    max-width: 300px;
+    margin: 0 auto 18px auto;
+}
+
+.font1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin: 0;
+    color: #0f172a;
+}
+
+.span1 {
+    background-color: #fef08a;
+    color: #854d0e;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 5px;
+}
+
+.blok-tag {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 8px #0f172a0a;
+}
+
+.font2 {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+    overflow-x: auto;
+}
+
+.span2 {
+    color: #8b4513;
+    background-color: #faebd7;
+}
+
+.hasil-div {
+    background-color: #7c3aed;
+    color: #f8fafc;
+}
+
+.kesimpulan {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 20px;
+}
+
+ul {
+    margin-top: 6px;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 24px 0;
+}
