@@ -1,0 +1,1 @@
+ alert ('Contoh dengan menggunakan eksternal javascript');
